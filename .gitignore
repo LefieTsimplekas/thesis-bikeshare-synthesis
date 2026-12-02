@@ -87,3 +87,11 @@ Thesis/
 
 
 src/Non_Used_Code
+# ── Secrets (Telegram bot token) ──────────────────────────────────────────────
+src/notifier.py
+
+
+Graphs
+
+
+data\processed\nyc_split_manifest.json
