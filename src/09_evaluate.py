@@ -2,6 +2,12 @@
 09_evaluate.py
 
 Αξιολόγηση συνόλων δεδομένων απέναντι στο κλειδωμένο London test (§6).
+
+Με --reference val η σύγκριση γίνεται με το σύνολο επικύρωσης του Λονδίνου (D_val)
+αντί για το test. Χρησιμοποιείται μόνο για να ελεγχθεί ότι η επιλογή των εποχών του
+08b δεν εξαρτάται από το test. Τα αποτελέσματα γράφονται σε ξεχωριστά αρχεία
+(metrics_val.csv, columns_{name}_val.csv, by_origin_{name}_val.csv), ώστε να μην
+αγγίζονται τα αποτελέσματα του test.
 Δουλεύει για κάθε σύνολο με τις 8 στήλες γένεσης: συνθετικά (07, Επίπεδο 2) και
 πραγματικά σύνολα εκπαίδευσης ως baselines (R-A, R-B, R-C, R-D, χωρίς μοντέλο).
 
@@ -33,12 +39,14 @@
   python src/09_evaluate.py --synthetic data/synthetic/tabddpm_D.parquet ...
   python src/09_evaluate.py --synthetic "data/synthetic/tabddpm_*_s*_g*.parquet"   (μοτίβο)
   python src/09_evaluate.py --real A B C D
+  python src/09_evaluate.py --reference val --synthetic "data/synthetic/ctgan_C_e*_s*_g1.parquet"
   (τα δύο μαζί επιτρέπονται)
 
 Έξοδοι:
   artifacts/evaluation/metrics.csv       μία γραμμή ανά σύνολο (ενημερώνεται, δεν σβήνεται)
   artifacts/evaluation/columns_{name}.csv  μετρικές ανά στήλη
   artifacts/evaluation/by_origin_{name}.csv  διάρκεια/απόσταση ανά τύπο σταθμού
+  (με --reference val: metrics_val.csv, columns_{name}_val.csv, by_origin_{name}_val.csv)
 """
 
 import argparse
@@ -266,7 +274,8 @@ def by_origin(S: pd.DataFrame, T: pd.DataFrame) -> pd.DataFrame:
 
 
 # ---------------------------------------------------------------------------
-def evaluate(name: str, S: pd.DataFrame, T: pd.DataFrame, schema: dict, seed: int) -> dict:
+def evaluate(name: str, S: pd.DataFrame, T: pd.DataFrame, schema: dict, seed: int,
+             suffix: str = "") -> dict:
     print(f"\n===== {name} ({len(S):,} rows) =====")
     S = add_derived(S)
     fid, cols = fidelity(S, T, schema)
@@ -289,8 +298,8 @@ def evaluate(name: str, S: pd.DataFrame, T: pd.DataFrame, schema: dict, seed: in
           f"round trip {res['pct_round_trip']:.1f}% | coverage hour x day {res['coverage_hour_x_dow']:.3f}")
 
     EVAL_DIR.mkdir(parents=True, exist_ok=True)
-    cols.to_csv(EVAL_DIR / f"columns_{name}.csv", index=False)
-    by_origin(S, T).to_csv(EVAL_DIR / f"by_origin_{name}.csv", index=False)
+    cols.to_csv(EVAL_DIR / f"columns_{name}{suffix}.csv", index=False)
+    by_origin(S, T).to_csv(EVAL_DIR / f"by_origin_{name}{suffix}.csv", index=False)
     return res
 
 
@@ -300,11 +309,15 @@ def main() -> None:
     ap.add_argument("--real", nargs="*", default=[], choices=["A", "B", "C", "D"],
                     help="πραγματικά baselines R-* από το {σενάριο}_train")
     ap.add_argument("--seed", type=int, default=SAMPLING_SEED)
+    ap.add_argument("--reference", choices=["test", "val"], default="test",
+                    help="test: κλειδωμένο London test (προεπιλογή)· val: London validation (D_val)")
     args = ap.parse_args()
 
     schema = load_schema()
-    T = add_derived(load_table("london_test"))
-    print(f"London test: {len(T):,} rows")
+    ref_table = "london_test" if args.reference == "test" else "D_val"
+    suffix = "" if args.reference == "test" else "_val"
+    T = add_derived(load_table(ref_table))
+    print(f"Reference: London {args.reference} ({ref_table}), {len(T):,} rows")
 
     results = []
     # Τα μοτίβα (π.χ. data/synthetic/tabddpm_A_s*_g*.parquet) αναπτύσσονται εδώ,
@@ -312,13 +325,13 @@ def main() -> None:
     paths = sorted({p for pat in args.synthetic for p in (glob.glob(pat) or [pat])})
     for path in paths:
         S = pd.read_parquet(path)
-        results.append(evaluate(Path(path).stem, S, T, schema, args.seed))
+        results.append(evaluate(Path(path).stem, S, T, schema, args.seed, suffix))
     for sc in args.real:
         R = load_table(f"{sc}_train").sample(n=len(T), random_state=args.seed)
-        results.append(evaluate(f"R-{sc}", R, T, schema, args.seed))
+        results.append(evaluate(f"R-{sc}", R, T, schema, args.seed, suffix))
 
     new = pd.DataFrame(results)
-    out = EVAL_DIR / "metrics.csv"
+    out = EVAL_DIR / f"metrics{suffix}.csv"
     if out.exists():
         old = pd.read_csv(out)
         new = pd.concat([old[~old.dataset.isin(new.dataset)], new], ignore_index=True)
