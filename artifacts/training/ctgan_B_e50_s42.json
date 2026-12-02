@@ -1,0 +1,269 @@
+{
+ "model": "ctgan",
+ "scenario": "B",
+ "epochs": 50,
+ "steps": 72100,
+ "batch_size": 500,
+ "seed": 42,
+ "gen_seed": 1,
+ "train_rows": 720809,
+ "sdv": "2.2.0",
+ "enforce_min_max_values": false,
+ "enforce_rounding": false,
+ "retrained_missing_model": false,
+ "fit_minutes": 33.62,
+ "gen_minutes": 0.04,
+ "file": "ctgan_B_e50_s42_g1.parquet",
+ "loss": [
+  {
+   "Epoch": 0,
+   "Generator Loss": -1.2180386781692505,
+   "Discriminator Loss": 0.06725776195526123
+  },
+  {
+   "Epoch": 1,
+   "Generator Loss": -1.5355596542358398,
+   "Discriminator Loss": -0.026402711868286133
+  },
+  {
+   "Epoch": 2,
+   "Generator Loss": -1.474142074584961,
+   "Discriminator Loss": -0.22702360153198242
+  },
+  {
+   "Epoch": 3,
+   "Generator Loss": -1.4296996593475342,
+   "Discriminator Loss": -0.17262542247772217
+  },
+  {
+   "Epoch": 4,
+   "Generator Loss": -1.1170884370803833,
+   "Discriminator Loss": 0.19081974029541016
+  },
+  {
+   "Epoch": 5,
+   "Generator Loss": -1.1370609998703003,
+   "Discriminator Loss": -0.0026491880416870117
+  },
+  {
+   "Epoch": 6,
+   "Generator Loss": -0.7787690758705139,
+   "Discriminator Loss": 0.05865466594696045
+  },
+  {
+   "Epoch": 7,
+   "Generator Loss": -0.7631701231002808,
+   "Discriminator Loss": -0.08691233396530151
+  },
+  {
+   "Epoch": 8,
+   "Generator Loss": -0.7095969915390015,
+   "Discriminator Loss": 0.09466946125030518
+  },
+  {
+   "Epoch": 9,
+   "Generator Loss": -0.5194721817970276,
+   "Discriminator Loss": 0.21340230107307434
+  },
+  {
+   "Epoch": 10,
+   "Generator Loss": -0.6061791777610779,
+   "Discriminator Loss": -0.1323643922805786
+  },
+  {
+   "Epoch": 11,
+   "Generator Loss": -0.6353685259819031,
+   "Discriminator Loss": 0.09791988134384155
+  },
+  {
+   "Epoch": 12,
+   "Generator Loss": -0.562911868095398,
+   "Discriminator Loss": 0.09486937522888184
+  },
+  {
+   "Epoch": 13,
+   "Generator Loss": -0.10623631626367569,
+   "Discriminator Loss": 0.07967422902584076
+  },
+  {
+   "Epoch": 14,
+   "Generator Loss": -0.29246386885643005,
+   "Discriminator Loss": -0.08560267090797424
+  },
+  {
+   "Epoch": 15,
+   "Generator Loss": -0.29398027062416077,
+   "Discriminator Loss": -0.07699993252754211
+  },
+  {
+   "Epoch": 16,
+   "Generator Loss": -0.1460498571395874,
+   "Discriminator Loss": -0.2356039434671402
+  },
+  {
+   "Epoch": 17,
+   "Generator Loss": -0.48542696237564087,
+   "Discriminator Loss": 0.07108411192893982
+  },
+  {
+   "Epoch": 18,
+   "Generator Loss": -0.35565632581710815,
+   "Discriminator Loss": 0.020344704389572144
+  },
+  {
+   "Epoch": 19,
+   "Generator Loss": -0.44996559619903564,
+   "Discriminator Loss": -0.01855596899986267
+  },
+  {
+   "Epoch": 20,
+   "Generator Loss": -0.5591490268707275,
+   "Discriminator Loss": 0.04149320721626282
+  },
+  {
+   "Epoch": 21,
+   "Generator Loss": -0.6789312958717346,
+   "Discriminator Loss": 0.031577348709106445
+  },
+  {
+   "Epoch": 22,
+   "Generator Loss": -0.5833718776702881,
+   "Discriminator Loss": 0.032269954681396484
+  },
+  {
+   "Epoch": 23,
+   "Generator Loss": -0.45566684007644653,
+   "Discriminator Loss": -0.007568776607513428
+  },
+  {
+   "Epoch": 24,
+   "Generator Loss": -0.535241961479187,
+   "Discriminator Loss": -0.05324932932853699
+  },
+  {
+   "Epoch": 25,
+   "Generator Loss": -0.685551106929779,
+   "Discriminator Loss": -0.03275442123413086
+  },
+  {
+   "Epoch": 26,
+   "Generator Loss": -0.8619471788406372,
+   "Discriminator Loss": 0.01403719186782837
+  },
+  {
+   "Epoch": 27,
+   "Generator Loss": -0.5494964718818665,
+   "Discriminator Loss": -0.14260345697402954
+  },
+  {
+   "Epoch": 28,
+   "Generator Loss": -0.6731785535812378,
+   "Discriminator Loss": -0.16887634992599487
+  },
+  {
+   "Epoch": 29,
+   "Generator Loss": -0.867652177810669,
+   "Discriminator Loss": 0.13733452558517456
+  },
+  {
+   "Epoch": 30,
+   "Generator Loss": -0.9398245215415955,
+   "Discriminator Loss": 0.05236274003982544
+  },
+  {
+   "Epoch": 31,
+   "Generator Loss": -0.7645252346992493,
+   "Discriminator Loss": -0.10514521598815918
+  },
+  {
+   "Epoch": 32,
+   "Generator Loss": -0.6950081586837769,
+   "Discriminator Loss": -0.07749056816101074
+  },
+  {
+   "Epoch": 33,
+   "Generator Loss": -0.9871167540550232,
+   "Discriminator Loss": -0.25203073024749756
+  },
+  {
+   "Epoch": 34,
+   "Generator Loss": -0.8898821473121643,
+   "Discriminator Loss": -0.04599583148956299
+  },
+  {
+   "Epoch": 35,
+   "Generator Loss": -0.6033874750137329,
+   "Discriminator Loss": -0.024865150451660156
+  },
+  {
+   "Epoch": 36,
+   "Generator Loss": -0.9287233352661133,
+   "Discriminator Loss": -0.02001941204071045
+  },
+  {
+   "Epoch": 37,
+   "Generator Loss": -1.0941779613494873,
+   "Discriminator Loss": -0.07100605964660645
+  },
+  {
+   "Epoch": 38,
+   "Generator Loss": -0.8956766128540039,
+   "Discriminator Loss": 0.11021029949188232
+  },
+  {
+   "Epoch": 39,
+   "Generator Loss": -0.7482189536094666,
+   "Discriminator Loss": 0.05402857065200806
+  },
+  {
+   "Epoch": 40,
+   "Generator Loss": -0.7374995946884155,
+   "Discriminator Loss": 0.07588464021682739
+  },
+  {
+   "Epoch": 41,
+   "Generator Loss": -0.9046486616134644,
+   "Discriminator Loss": -0.1580563187599182
+  },
+  {
+   "Epoch": 42,
+   "Generator Loss": -0.7140722274780273,
+   "Discriminator Loss": -0.029159724712371826
+  },
+  {
+   "Epoch": 43,
+   "Generator Loss": -0.7085609436035156,
+   "Discriminator Loss": 0.1402568221092224
+  },
+  {
+   "Epoch": 44,
+   "Generator Loss": -0.7473961710929871,
+   "Discriminator Loss": -0.07046633958816528
+  },
+  {
+   "Epoch": 45,
+   "Generator Loss": -0.7174469232559204,
+   "Discriminator Loss": -0.23543274402618408
+  },
+  {
+   "Epoch": 46,
+   "Generator Loss": -0.38962531089782715,
+   "Discriminator Loss": 0.2573769986629486
+  },
+  {
+   "Epoch": 47,
+   "Generator Loss": -0.6400896310806274,
+   "Discriminator Loss": -0.029359519481658936
+  },
+  {
+   "Epoch": 48,
+   "Generator Loss": -0.3371114432811737,
+   "Discriminator Loss": -0.2227199524641037
+  },
+  {
+   "Epoch": 49,
+   "Generator Loss": -0.320573627948761,
+   "Discriminator Loss": 0.05296146869659424
+  }
+ ]
+}

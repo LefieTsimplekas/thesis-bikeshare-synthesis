@@ -1,0 +1,88 @@
+{
+ "model": "ctgan",
+ "scenario": "C",
+ "epochs": 14,
+ "steps": 20188,
+ "batch_size": 500,
+ "seed": 43,
+ "gen_seed": 1,
+ "train_rows": 720809,
+ "sdv": "2.2.0",
+ "enforce_min_max_values": false,
+ "enforce_rounding": false,
+ "fit_minutes": 12.71,
+ "gen_minutes": 0.04,
+ "file": "ctgan_C_e14_s43_g1.parquet",
+ "loss": [
+  {
+   "Epoch": 0,
+   "Generator Loss": -1.1922640800476074,
+   "Discriminator Loss": -0.03133440017700195
+  },
+  {
+   "Epoch": 1,
+   "Generator Loss": -1.5539748668670654,
+   "Discriminator Loss": -0.08234786987304688
+  },
+  {
+   "Epoch": 2,
+   "Generator Loss": -1.632936716079712,
+   "Discriminator Loss": -0.011229872703552246
+  },
+  {
+   "Epoch": 3,
+   "Generator Loss": -1.8209664821624756,
+   "Discriminator Loss": -0.10521399974822998
+  },
+  {
+   "Epoch": 4,
+   "Generator Loss": -1.6627577543258667,
+   "Discriminator Loss": -0.03181564807891846
+  },
+  {
+   "Epoch": 5,
+   "Generator Loss": -1.5586014986038208,
+   "Discriminator Loss": -0.03682088851928711
+  },
+  {
+   "Epoch": 6,
+   "Generator Loss": -1.4760900735855103,
+   "Discriminator Loss": -0.1412442922592163
+  },
+  {
+   "Epoch": 7,
+   "Generator Loss": -1.394303321838379,
+   "Discriminator Loss": 0.0037680864334106445
+  },
+  {
+   "Epoch": 8,
+   "Generator Loss": -1.4663846492767334,
+   "Discriminator Loss": -0.0984182357788086
+  },
+  {
+   "Epoch": 9,
+   "Generator Loss": -1.4576623439788818,
+   "Discriminator Loss": 0.023779749870300293
+  },
+  {
+   "Epoch": 10,
+   "Generator Loss": -1.3631811141967773,
+   "Discriminator Loss": -0.0411909818649292
+  },
+  {
+   "Epoch": 11,
+   "Generator Loss": -1.3071508407592773,
+   "Discriminator Loss": 0.08694696426391602
+  },
+  {
+   "Epoch": 12,
+   "Generator Loss": -1.321311116218567,
+   "Discriminator Loss": 0.04330122470855713
+  },
+  {
+   "Epoch": 13,
+   "Generator Loss": -1.2669439315795898,
+   "Discriminator Loss": 0.039608001708984375
+  }
+ ]
+}

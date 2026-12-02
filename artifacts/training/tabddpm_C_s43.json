@@ -1,0 +1,31 @@
+{
+ "scenario": "C",
+ "seed": 43,
+ "generations": {
+  "101": {
+   "rows": 200000,
+   "minutes": 9.02,
+   "file": "tabddpm_C_s43_g101.parquet"
+  },
+  "102": {
+   "rows": 200000,
+   "minutes": 8.97,
+   "file": "tabddpm_C_s43_g102.parquet"
+  },
+  "103": {
+   "rows": 200000,
+   "minutes": 8.88,
+   "file": "tabddpm_C_s43_g103.parquet"
+  },
+  "104": {
+   "rows": 200000,
+   "minutes": 8.71,
+   "file": "tabddpm_C_s43_g104.parquet"
+  },
+  "105": {
+   "rows": 200000,
+   "minutes": 8.86,
+   "file": "tabddpm_C_s43_g105.parquet"
+  }
+ }
+}

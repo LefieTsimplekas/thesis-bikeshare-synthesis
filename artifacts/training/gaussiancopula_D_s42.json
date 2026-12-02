@@ -1,0 +1,18 @@
+{
+ "model": "gaussiancopula",
+ "scenario": "D",
+ "epochs": null,
+ "steps": null,
+ "batch_size": null,
+ "seed": 42,
+ "gen_seed": 1,
+ "train_rows": 720809,
+ "sdv": "2.2.0",
+ "enforce_min_max_values": false,
+ "enforce_rounding": false,
+ "retrained_missing_model": false,
+ "fit_minutes": 2.19,
+ "gen_minutes": 0.06,
+ "file": "gaussiancopula_D_s42_g1.parquet",
+ "loss": null
+}

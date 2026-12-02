@@ -1,0 +1,40 @@
+{
+  "pool": "tabddpm_C_s43_pool.parquet",
+  "pool_rows": 1000000,
+  "mix": "oracle",
+  "scenario": "C",
+  "rows": 200000,
+  "duplicate_share": 0.0,
+  "by_type": {
+    "0": {
+      "target": 47372,
+      "available": 289049,
+      "duplicates": 0
+    },
+    "1": {
+      "target": 62095,
+      "available": 366722,
+      "duplicates": 0
+    },
+    "2": {
+      "target": 27653,
+      "available": 192893,
+      "duplicates": 0
+    },
+    "3": {
+      "target": 17965,
+      "available": 27834,
+      "duplicates": 0
+    },
+    "4": {
+      "target": 42136,
+      "available": 92572,
+      "duplicates": 0
+    },
+    "5": {
+      "target": 2779,
+      "available": 30930,
+      "duplicates": 0
+    }
+  }
+}

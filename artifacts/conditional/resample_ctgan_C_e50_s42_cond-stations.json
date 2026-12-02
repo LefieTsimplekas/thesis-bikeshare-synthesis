@@ -1,0 +1,40 @@
+{
+  "pool": "ctgan_C_e50_s42_pool.parquet",
+  "pool_rows": 1000000,
+  "mix": "stations",
+  "scenario": "C",
+  "rows": 200000,
+  "duplicate_share": 0.0,
+  "by_type": {
+    "0": {
+      "target": 35176,
+      "available": 266603,
+      "duplicates": 0
+    },
+    "1": {
+      "target": 58794,
+      "available": 341896,
+      "duplicates": 0
+    },
+    "2": {
+      "target": 27889,
+      "available": 196147,
+      "duplicates": 0
+    },
+    "3": {
+      "target": 24372,
+      "available": 39073,
+      "duplicates": 0
+    },
+    "4": {
+      "target": 49749,
+      "available": 103732,
+      "duplicates": 0
+    },
+    "5": {
+      "target": 4020,
+      "available": 52549,
+      "duplicates": 0
+    }
+  }
+}

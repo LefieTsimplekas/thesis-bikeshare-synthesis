@@ -57,6 +57,8 @@ from xgboost import XGBClassifier, XGBRegressor
 from config import SAMPLING_SEED
 from model_io import load_schema, load_table, add_derived
 
+from notifier import notify_when_done
+
 EVAL_DIR = Path("artifacts/evaluation")
 SPEED_LIMIT = {"classic_bike": 30.0, "electric_bike": 35.0}
 N_BINS = 50
@@ -293,7 +295,7 @@ def evaluate(name: str, S: pd.DataFrame, T: pd.DataFrame, schema: dict, seed: in
     by_origin(S, T).to_csv(EVAL_DIR / f"by_origin_{name}.csv", index=False)
     return res
 
-
+@notify_when_done
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--synthetic", nargs="*", default=[], help="αρχεία parquet συνθετικών")
@@ -324,7 +326,6 @@ def main() -> None:
         new = pd.concat([old[~old.dataset.isin(new.dataset)], new], ignore_index=True)
     new.to_csv(out, index=False)
     print(f"\nSaved {out} ({len(new)} datasets)")
-
 
 if __name__ == "__main__":
     main()

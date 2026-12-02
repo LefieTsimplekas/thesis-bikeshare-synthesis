@@ -1,0 +1,40 @@
+{
+  "pool": "tvae_C_e100_s42_pool.parquet",
+  "pool_rows": 1000000,
+  "mix": "rate",
+  "scenario": "C",
+  "rows": 200000,
+  "duplicate_share": 0.001555,
+  "by_type": {
+    "0": {
+      "target": 71065,
+      "available": 289627,
+      "duplicates": 0
+    },
+    "1": {
+      "target": 80904,
+      "available": 355877,
+      "duplicates": 0
+    },
+    "2": {
+      "target": 14585,
+      "available": 149160,
+      "duplicates": 0
+    },
+    "3": {
+      "target": 10315,
+      "available": 10685,
+      "duplicates": 0
+    },
+    "4": {
+      "target": 22809,
+      "available": 194640,
+      "duplicates": 0
+    },
+    "5": {
+      "target": 322,
+      "available": 11,
+      "duplicates": 311
+    }
+  }
+}

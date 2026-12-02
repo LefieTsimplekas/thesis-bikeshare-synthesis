@@ -59,6 +59,7 @@ import pandas as pd
 from scipy import stats
 
 from config import SAMPLING_SEED
+from notifier import notify_when_done
 
 EVAL_DIR = Path("artifacts/evaluation")
 SCENARIOS = ["A", "B", "C", "D"]
@@ -197,7 +198,7 @@ def better(diff: float, cis: list, first: str, second: str, direction) -> str:
     first_higher = diff > 0
     return first if first_higher == (direction == "high") else second
 
-
+@notify_when_done
 # ---------------------------------------------------------------------------
 def main() -> None:
     ap = argparse.ArgumentParser()
