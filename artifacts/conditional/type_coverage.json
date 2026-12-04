@@ -1,0 +1,37 @@
+{
+  "low_threshold": 0.25,
+  "train_share": {
+    "0": 0.2905,
+    "1": 0.366,
+    "2": 0.193,
+    "3": 0.0273,
+    "4": 0.0923,
+    "5": 0.031
+  },
+  "low_coverage": [
+    {
+      "tag": "tvae_C_e100_s42",
+      "origin_type": 5,
+      "count": 11,
+      "share": 1e-05,
+      "train_share": 0.03098,
+      "ratio": 0.00036
+    },
+    {
+      "tag": "tvae_C_e100_s44",
+      "origin_type": 3,
+      "count": 946,
+      "share": 0.00095,
+      "train_share": 0.02729,
+      "ratio": 0.03467
+    },
+    {
+      "tag": "tvae_C_e100_s44",
+      "origin_type": 5,
+      "count": 5162,
+      "share": 0.00516,
+      "train_share": 0.03098,
+      "ratio": 0.16661
+    }
+  ]
+}
