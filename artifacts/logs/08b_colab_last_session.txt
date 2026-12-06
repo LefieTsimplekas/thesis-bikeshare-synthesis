@@ -1,0 +1,72 @@
+Mounted at /content/drive
+tvae_C_e14_s42_g1.parquet: υπάρχει ήδη, παραλείπεται
+
+===== tvae | scenario C | 14 epochs | seed 43 =====
+Training: 6.5 min, 20,188 steps
+Generation: 200,000 rows in 0.0 min -> data/synthetic/tvae_C_e14_s43_g1.parquet
+  train     e-bike  58.6% | round trip  3.0% | median duration  9.30 min | median distance  2.03 km
+  synthetic e-bike  56.4% | round trip  2.2% | median duration  9.60 min | median distance  2.03 km
+
+===== tvae | scenario C | 14 epochs | seed 44 =====
+Training: 6.3 min, 20,188 steps
+Generation: 200,000 rows in 0.0 min -> data/synthetic/tvae_C_e14_s44_g1.parquet
+  train     e-bike  58.6% | round trip  3.0% | median duration  9.30 min | median distance  2.03 km
+  synthetic e-bike  58.4% | round trip  1.6% | median duration  9.67 min | median distance  1.99 km
+tvae_C_e50_s42_g1.parquet: υπάρχει ήδη, παραλείπεται
+
+===== tvae | scenario C | 50 epochs | seed 43 =====
+Training: 13.5 min, 72,100 steps
+Generation: 200,000 rows in 0.0 min -> data/synthetic/tvae_C_e50_s43_g1.parquet
+  train     e-bike  58.6% | round trip  3.0% | median duration  9.30 min | median distance  2.03 km
+  synthetic e-bike  56.8% | round trip  2.6% | median duration  9.21 min | median distance  2.00 km
+
+===== tvae | scenario C | 50 epochs | seed 44 =====
+Training: 13.3 min, 72,100 steps
+Generation: 200,000 rows in 0.0 min -> data/synthetic/tvae_C_e50_s44_g1.parquet
+  train     e-bike  58.6% | round trip  3.0% | median duration  9.30 min | median distance  2.03 km
+  synthetic e-bike  58.2% | round trip  2.2% | median duration  9.33 min | median distance  2.02 km
+tvae_C_e100_s42_g1.parquet: υπάρχει ήδη, παραλείπεται
+
+===== tvae | scenario C | 100 epochs | seed 43 =====
+Training: 22.9 min, 144,200 steps
+Generation: 200,000 rows in 0.0 min -> data/synthetic/tvae_C_e100_s43_g1.parquet
+  train     e-bike  58.6% | round trip  3.0% | median duration  9.30 min | median distance  2.03 km
+  synthetic e-bike  57.6% | round trip  2.8% | median duration  9.25 min | median distance  2.03 km
+
+===== tvae | scenario C | 100 epochs | seed 44 =====
+Training: 22.9 min, 144,200 steps
+Generation: 200,000 rows in 0.0 min -> data/synthetic/tvae_C_e100_s44_g1.parquet
+  train     e-bike  58.6% | round trip  3.0% | median duration  9.30 min | median distance  2.03 km
+  synthetic e-bike  58.1% | round trip  2.1% | median duration  9.37 min | median distance  2.05 km
+ctgan_C_e14_s42_g1.parquet: υπάρχει ήδη, παραλείπεται
+
+===== ctgan | scenario C | 14 epochs | seed 43 =====
+Training: 12.7 min, 20,188 steps
+Generation: 200,000 rows in 0.0 min -> data/synthetic/ctgan_C_e14_s43_g1.parquet
+  train     e-bike  58.6% | round trip  3.0% | median duration  9.30 min | median distance  2.03 km
+  synthetic e-bike  57.2% | round trip  9.5% | median duration  8.40 min | median distance  1.73 km
+
+===== ctgan | scenario C | 14 epochs | seed 44 =====
+Training: 12.5 min, 20,188 steps
+Generation: 200,000 rows in 0.0 min -> data/synthetic/ctgan_C_e14_s44_g1.parquet
+  train     e-bike  58.6% | round trip  3.0% | median duration  9.30 min | median distance  2.03 km
+  synthetic e-bike  60.8% | round trip 10.9% | median duration  9.24 min | median distance  1.95 km
+ctgan_C_e50_s42_g1.parquet: υπάρχει ήδη, παραλείπεται
+
+===== ctgan | scenario C | 50 epochs | seed 43 =====
+Training: 35.7 min, 72,100 steps
+Generation: 200,000 rows in 0.0 min -> data/synthetic/ctgan_C_e50_s43_g1.parquet
+  train     e-bike  58.6% | round trip  3.0% | median duration  9.30 min | median distance  2.03 km
+  synthetic e-bike  50.6% | round trip 10.2% | median duration  9.89 min | median distance  1.88 km
+
+===== ctgan | scenario C | 50 epochs | seed 44 =====
+Training: 36.1 min, 72,100 steps
+Generation: 200,000 rows in 0.0 min -> data/synthetic/ctgan_C_e50_s44_g1.parquet
+  train     e-bike  58.6% | round trip  3.0% | median duration  9.30 min | median distance  2.03 km
+  synthetic e-bike  58.0% | round trip 10.6% | median duration  9.54 min | median distance  1.76 km
+ctgan_C_e100_s42_g1.parquet: υπάρχει ήδη, παραλείπεται
+
+===== ctgan | scenario C | 100 epochs | seed 43 =====
+
+Σταμάτησε από εσένα· το runtime μένει συνδεδεμένο.
+10 logs εκπαίδευσης στο Drive (outputs/training)

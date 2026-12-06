@@ -1,0 +1,88 @@
+Mounted at /content/drive
+Εκτελέσεις: gaussiancopula_D_s42 [done], gaussiancopula_D_s43 [done], gaussiancopula_D_s44 [done], gaussiancopula_C_s42 [done], gaussiancopula_C_s43 [done], gaussiancopula_C_s44 [done], gaussiancopula_A_s42 [done], gaussiancopula_A_s43 [done], gaussiancopula_A_s44 [done], gaussiancopula_B_s42 [done], gaussiancopula_B_s43 [done], gaussiancopula_B_s44 [done], tvae_D_e100_s42 [done], tvae_D_e100_s43 [done], tvae_D_e100_s44 [done], ctgan_D_e50_s42 [done], ctgan_D_e50_s43 [done], ctgan_D_e50_s44 [done], tvae_C_e100_s42 [done], tvae_C_e100_s43 [done], tvae_C_e100_s44 [done], ctgan_C_e50_s42 [done], ctgan_C_e50_s43 [done], ctgan_C_e50_s44 [done], tvae_A_e100_s42 [done], tvae_A_e100_s43 [done], tvae_A_e100_s44 [done], ctgan_A_e50_s42 [todo], ctgan_A_e50_s43 [todo], ctgan_A_e50_s44 [todo], tvae_B_e100_s42 [todo], tvae_B_e100_s43 [todo], tvae_B_e100_s44 [todo], ctgan_B_e50_s42 [todo], ctgan_B_e50_s43 [todo], ctgan_B_e50_s44 [todo]
+Μένουν 9 από 36
+gaussiancopula_D_s42_g1.parquet: υπάρχει ήδη, παραλείπεται
+gaussiancopula_D_s43_g1.parquet: υπάρχει ήδη, παραλείπεται
+gaussiancopula_D_s44_g1.parquet: υπάρχει ήδη, παραλείπεται
+gaussiancopula_C_s42_g1.parquet: υπάρχει ήδη, παραλείπεται
+gaussiancopula_C_s43_g1.parquet: υπάρχει ήδη, παραλείπεται
+gaussiancopula_C_s44_g1.parquet: υπάρχει ήδη, παραλείπεται
+gaussiancopula_A_s42_g1.parquet: υπάρχει ήδη, παραλείπεται
+gaussiancopula_A_s43_g1.parquet: υπάρχει ήδη, παραλείπεται
+gaussiancopula_A_s44_g1.parquet: υπάρχει ήδη, παραλείπεται
+gaussiancopula_B_s42_g1.parquet: υπάρχει ήδη, παραλείπεται
+gaussiancopula_B_s43_g1.parquet: υπάρχει ήδη, παραλείπεται
+gaussiancopula_B_s44_g1.parquet: υπάρχει ήδη, παραλείπεται
+tvae_D_e100_s42_g1.parquet: υπάρχει ήδη, παραλείπεται
+tvae_D_e100_s43_g1.parquet: υπάρχει ήδη, παραλείπεται
+tvae_D_e100_s44_g1.parquet: υπάρχει ήδη, παραλείπεται
+ctgan_D_e50_s42_g1.parquet: υπάρχει ήδη, παραλείπεται
+ctgan_D_e50_s43_g1.parquet: υπάρχει ήδη, παραλείπεται
+ctgan_D_e50_s44_g1.parquet: υπάρχει ήδη, παραλείπεται
+tvae_C_e100_s42_g1.parquet: υπάρχει ήδη, παραλείπεται
+tvae_C_e100_s43_g1.parquet: υπάρχει ήδη, παραλείπεται
+tvae_C_e100_s44_g1.parquet: υπάρχει ήδη, παραλείπεται
+ctgan_C_e50_s42_g1.parquet: υπάρχει ήδη, παραλείπεται
+ctgan_C_e50_s43_g1.parquet: υπάρχει ήδη, παραλείπεται
+ctgan_C_e50_s44_g1.parquet: υπάρχει ήδη, παραλείπεται
+tvae_A_e100_s42_g1.parquet: υπάρχει ήδη, παραλείπεται
+tvae_A_e100_s43_g1.parquet: υπάρχει ήδη, παραλείπεται
+tvae_A_e100_s44_g1.parquet: υπάρχει ήδη, παραλείπεται
+
+===== ctgan | scenario A | 50 epochs | seed 42 =====
+Training: 35.1 min, 72,100 steps
+Generation: 200,000 rows in 0.0 min -> data/synthetic/ctgan_A_e50_s42_g1.parquet
+  train     e-bike  46.9% | round trip  4.1% | median duration  9.87 min | median distance  2.09 km
+  synthetic e-bike  42.0% | round trip 11.3% | median duration 10.15 min | median distance  1.95 km
+
+===== ctgan | scenario A | 50 epochs | seed 43 =====
+Training: 34.2 min, 72,100 steps
+Generation: 200,000 rows in 0.0 min -> data/synthetic/ctgan_A_e50_s43_g1.parquet
+  train     e-bike  46.9% | round trip  4.1% | median duration  9.87 min | median distance  2.09 km
+  synthetic e-bike  48.1% | round trip 10.9% | median duration  9.58 min | median distance  1.84 km
+
+===== ctgan | scenario A | 50 epochs | seed 44 =====
+Training: 34.0 min, 72,100 steps
+Generation: 200,000 rows in 0.0 min -> data/synthetic/ctgan_A_e50_s44_g1.parquet
+  train     e-bike  46.9% | round trip  4.1% | median duration  9.87 min | median distance  2.09 km
+  synthetic e-bike  52.1% | round trip 10.3% | median duration 10.06 min | median distance  1.87 km
+
+===== tvae | scenario B | 100 epochs | seed 42 =====
+Training: 22.3 min, 144,200 steps
+Generation: 200,000 rows in 0.0 min -> data/synthetic/tvae_B_e100_s42_g1.parquet
+  train     e-bike  70.4% | round trip  1.9% | median duration  8.78 min | median distance  1.96 km
+  synthetic e-bike  68.0% | round trip  0.4% | median duration  8.91 min | median distance  1.92 km
+
+===== tvae | scenario B | 100 epochs | seed 43 =====
+Training: 22.1 min, 144,200 steps
+Generation: 200,000 rows in 0.0 min -> data/synthetic/tvae_B_e100_s43_g1.parquet
+  train     e-bike  70.4% | round trip  1.9% | median duration  8.78 min | median distance  1.96 km
+  synthetic e-bike  67.5% | round trip  0.6% | median duration  9.20 min | median distance  2.05 km
+
+===== tvae | scenario B | 100 epochs | seed 44 =====
+Training: 22.2 min, 144,200 steps
+Generation: 200,000 rows in 0.0 min -> data/synthetic/tvae_B_e100_s44_g1.parquet
+  train     e-bike  70.4% | round trip  1.9% | median duration  8.78 min | median distance  1.96 km
+  synthetic e-bike  70.1% | round trip  0.9% | median duration  8.89 min | median distance  1.91 km
+
+===== ctgan | scenario B | 50 epochs | seed 42 =====
+Training: 33.6 min, 72,100 steps
+Generation: 200,000 rows in 0.0 min -> data/synthetic/ctgan_B_e50_s42_g1.parquet
+  train     e-bike  70.4% | round trip  1.9% | median duration  8.78 min | median distance  1.96 km
+  synthetic e-bike  67.8% | round trip  8.5% | median duration  8.99 min | median distance  1.79 km
+
+===== ctgan | scenario B | 50 epochs | seed 43 =====
+Training: 33.1 min, 72,100 steps
+Generation: 200,000 rows in 0.0 min -> data/synthetic/ctgan_B_e50_s43_g1.parquet
+  train     e-bike  70.4% | round trip  1.9% | median duration  8.78 min | median distance  1.96 km
+  synthetic e-bike  68.9% | round trip  9.1% | median duration  9.40 min | median distance  1.92 km
+
+===== ctgan | scenario B | 50 epochs | seed 44 =====
+Training: 34.2 min, 72,100 steps
+Generation: 200,000 rows in 0.0 min -> data/synthetic/ctgan_B_e50_s44_g1.parquet
+  train     e-bike  70.4% | round trip  1.9% | median duration  8.78 min | median distance  1.96 km
+  synthetic e-bike  57.4% | round trip  9.9% | median duration  8.80 min | median distance  1.79 km
+
+Τέλος σε 271 λεπτά
+9 logs εκπαίδευσης στο Drive (outputs/training)
+Συγχρονισμός Drive και αποσύνδεση runtime...
