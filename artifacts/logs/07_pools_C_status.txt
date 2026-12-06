@@ -1,0 +1,6 @@
+Mounted at /content/drive
+tabddpm_C_s42_pool.parquet: 1.000.000 γραμμές
+tabddpm_C_s43_pool.parquet: 1.000.000 γραμμές
+tabddpm_C_s44_pool.parquet: 1.000.000 γραμμές
+3 logs εκπαίδευσης στο Drive (outputs/training)
+Συγχρονισμός Drive και αποσύνδεση runtime...
