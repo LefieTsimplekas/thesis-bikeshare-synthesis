@@ -40,23 +40,34 @@
 | 10b_level2_analysis.py | 10b_level2_analysis.txt | Ανάλυση Επιπέδου 2 και 1b (84 σύνολα, TabDDPM με μία γένεση) | — |
 | 11_conditional.py mix | 11_conditional_mix.txt | Μείγματα τύπων σταθμών ανά σενάριο (stations, rate, oracle) | Η ελληνική επικεφαλίδα της πρώτης γραμμής αλλοιώθηκε κατά την αποθήκευση· οι αριθμοί είναι σωστοί |
 | 11_conditional.py resample | 11_conditional_resample.txt | Τα 36 σύνολα του 1b με το ποσοστό διπλοτύπων | — |
+| 08d_sensitivity_ctgan.py report | 08d_report.txt | Πίνακας του ελέγχου ευαισθησίας του CTGAN (hp0–hp3, val και test) | — |
+| 09_evaluate.py | 09_evaluate_08d_val.txt · 09_evaluate_08d_test.txt | Αξιολόγηση των hp1–hp3 στο London validation και στο σύνολο ελέγχου | Το hp0 είναι το ctgan_C_e50_s42_g1 του Επιπέδου 2 |
+
+## Από τις εξόδους του notebook του Colab
+
+Αποθηκεύτηκαν στις 06/12/2026 από τις εξόδους των κελιών του `Notebooks/colab_train_tabddpm.ipynb`. Το notebook κρατά μόνο την τελευταία εκτέλεση κάθε κελιού, οπότε τα logs είναι μερικά.
+
+| Script | Αρχείο | Τι περιλαμβάνεται | Κενά |
+| --- | --- | --- | --- |
+| 08b_convergence_check.py (κελί 7β) | 08b_colab_last_session.txt | Εκπαιδεύσεις CTGAN και TVAE στο C, seeds 43–44, 14/50/100 εποχές | Μόνο η τελευταία συνεδρία, που σταμάτησε χειροκίνητα· λείπουν το seed 42 και οι προηγούμενες συνεδρίες |
+| 08c_train_level2.py (κελί 8α) | 08c_colab_session2.txt | 2η συνεδρία: τα τελευταία 9 από τα 36 σύνολα (CTGAN A, TVAE B, CTGAN B), 271 λεπτά | Λείπει η 1η συνεδρία (27 σύνολα) |
+| 07_train_tabddpm.py `--generate-only` (κελί 8β) | 07_pools_C_status.txt | Επιβεβαίωση των τριών pools του TabDDPM στο C (1.000.000 γραμμές το καθένα) | Μόνο η κατάσταση· η έξοδος της γένεσης δεν διατηρήθηκε |
 
 ## Λείπουν (κατάσταση 06/12/2026)
 
+Για όλα τα βήματα του Colab, οι ρυθμίσεις, οι χρόνοι και οι απώλειες κάθε εκπαίδευσης βρίσκονται στα `artifacts/training/*.json`, ακόμη κι όπου λείπει η έξοδος της κονσόλας.
+
 | Βήμα | Πού έτρεξε | Κατάσταση |
 | --- | --- | --- |
-| 05d_station_type_maps.py | τοπικά | Χωρίς log· επανεκτέλεση σε δευτερόλεπτα |
-| 05e_silhouette.py | τοπικά | Δεν έχει τρέξει ακόμη |
-| 07 pools (`--generate-only`, 1b) | Colab, κελί 8β | Έξοδος μόνο στο notebook |
-| 07b_loss_curves.py | τοπικά | Έτρεξε (05/12)· τα αποτελέσματα είναι στο τοπικό branch results-07b, χωρίς push |
-| 08_pilot_timing.py | Colab, κελί 7α | Έξοδος μόνο στο notebook |
-| 08b_convergence_check.py | Colab, κελί 7β | Έξοδος μόνο στο notebook· η αξιολόγηση των seeds 43–44 είναι στο 09_seeds43_44.txt |
-| 08c_train_level2.py | Colab, κελί 8α | Έξοδος μόνο στο notebook· χρόνοι και απώλειες στα artifacts/training/*.json |
-| 08d_sensitivity_ctgan.py | Colab, κελί 9 (train)· τοπικά (report) | Τα αποτελέσματα είναι στο τοπικό branch results-08d, χωρίς push |
+| 05d_station_type_maps.py | τοπικά | Χωρίς log· τα σχήματα είναι στο artifacts/figures/ |
+| 05e_silhouette.py | τοπικά | Χωρίς log· αποτελέσματα στο artifacts/station_types/silhouette_by_type.csv |
+| 07b_loss_curves.py | τοπικά | Χωρίς log· αποτελέσματα στο artifacts/training/tabddpm_loss_summary.csv |
+| 08_pilot_timing.py | Colab, κελί 7α | Η έξοδος δεν διατηρήθηκε· οι χρόνοι αναφέρονται στο Κεφ. 5 (Πίνακας 5.4) |
+| 08d_sensitivity_ctgan.py train | Colab, κελί 9 | Η έξοδος δεν διατηρήθηκε· ρυθμίσεις και χρόνοι στα ctgan_C_e50_hp*_s42.json |
 | 09 για Επίπεδο 2, 1b, 08b (seed 42) και `--reference val` | τοπικά | Χωρίς log· τα αποτελέσματα υπάρχουν στα metrics.csv και metrics_val.csv |
 | 09b_privacy_dcr.py | τοπικά | Δεν έχει τρέξει ακόμη |
 
 Σημειώσεις
 - Όπου ένα κενό σημειώνεται ως screenshot, η αυτούσια έξοδος θα προκύψει από την τελική επανεκτέλεση της ροής με Tee-Object.
 - Από τα 05b και μετά, κάθε εκτέλεση αποθηκεύεται εδώ απευθείας.
-- Τα 09_seeds43_44.txt, 10b_level2_analysis.txt και 11_conditional_*.txt είναι σε κωδικοποίηση UTF-16 (προεπιλογή του Tee-Object στο Windows PowerShell), οπότε το GitHub δεν τα εμφανίζει σωστά. Το περιεχόμενό τους είναι ακέραιο.
+- Όλα τα logs είναι σε UTF-8 (μετατροπή από UTF-16 στις 06/12/2026). Οι νέες εκτελέσεις αποθηκεύονται με `Tee-Object -Encoding utf8` (PowerShell 7) ή `Out-File -Encoding utf8` (Windows PowerShell).
